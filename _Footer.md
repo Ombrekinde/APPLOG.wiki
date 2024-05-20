@@ -1,1 +1,1 @@
-Apprenons enseble ce travail
+Apprenons ensemble ce travail
